@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<checkstyle version="12.1.1">
+<file name="C:\Users\49176\IdeaProjects\hotel\src\main\java\com\acme\hotel\config\DevConfig.java">
+<error line="28" severity="info" message="Zeile ist 151 Zeichen lang (Obergrenze ist 120)." source="com.puppycrawl.tools.checkstyle.checks.sizes.LineLengthCheck"/>
+</file>
+<file name="C:\Users\49176\IdeaProjects\hotel\src\main\java\com\acme\hotel\controller\HotelDTO.java">
+<error line="28" column="1" severity="error" message="Falsche Reihenfolge des Imports von &apos;org.hibernate.validator.constraints.UniqueElements&apos;." source="com.puppycrawl.tools.checkstyle.checks.imports.ImportOrderCheck"/>
+<error line="58" column="21" severity="error" message="Die magische Zahl &apos;10&apos; sollte als Konstante definiert werden." source="com.puppycrawl.tools.checkstyle.checks.coding.MagicNumberCheck"/>
+</file>
+<file name="C:\Users\49176\IdeaProjects\hotel\src\main\java\com\acme\hotel\controller\HotelGetController.java">
+</file>
+<file name="C:\Users\49176\IdeaProjects\hotel\src\main\java\com\acme\hotel\controller\HotelMapper.java">
+<error line="4" column="1" severity="error" message="Falsche Reihenfolge des Imports von &apos;com.acme.hotel.entity.Angestellter&apos;." source="com.puppycrawl.tools.checkstyle.checks.imports.ImportOrderCheck"/>
+</file>
+<file name="C:\Users\49176\IdeaProjects\hotel\src\main\java\com\acme\hotel\repository\AngestellterBuilder.java">
+<error line="22" column="1" severity="error" message="Die Klasse AngestellterBuilder sollte als final deklariert werden." source="com.puppycrawl.tools.checkstyle.checks.design.FinalClassCheck"/>
+</file>
+<file name="C:\Users\49176\IdeaProjects\hotel\src\main\java\com\acme\hotel\repository\HotelBuilder.java">
+<error line="23" column="1" severity="error" message="Falsche Reihenfolge des Imports von &apos;java.util.List&apos;." source="com.puppycrawl.tools.checkstyle.checks.imports.ImportOrderCheck"/>
+<error line="29" column="1" severity="error" message="Die Klasse HotelBuilder sollte als final deklariert werden." source="com.puppycrawl.tools.checkstyle.checks.design.FinalClassCheck"/>
+</file>
+<file name="C:\Users\49176\IdeaProjects\hotel\src\main\java\com\acme\hotel\repository\MockDB.java">
+<error line="40" column="15" severity="error" message="Unbenutzte benannte lokale Variable &apos;currencyGermany&apos;." source="com.puppycrawl.tools.checkstyle.checks.coding.UnusedLocalVariableCheck"/>
+<error line="60" severity="info" message="Zeile ist 131 Zeichen lang (Obergrenze ist 120)." source="com.puppycrawl.tools.checkstyle.checks.sizes.LineLengthCheck"/>
+<error line="62" severity="info" message="Zeile ist 122 Zeichen lang (Obergrenze ist 120)." source="com.puppycrawl.tools.checkstyle.checks.sizes.LineLengthCheck"/>
+</file>
+<file name="C:\Users\49176\IdeaProjects\hotel\src\main\java\com\acme\hotel\repository\StandortBuilder.java">
+<error line="22" column="1" severity="error" message="Die Klasse StandortBuilder sollte als final deklariert werden." source="com.puppycrawl.tools.checkstyle.checks.design.FinalClassCheck"/>
+</file>
+<file name="C:\Users\49176\IdeaProjects\hotel\src\main\java\com\acme\hotel\service\NotFoundException.java">
+<error line="24" column="1" severity="error" message="Zusätzliche Trennung in der Importgruppe vor &apos;org.jspecify.annotations.Nullable&apos;" source="com.puppycrawl.tools.checkstyle.checks.imports.ImportOrderCheck"/>
+</file>
+</checkstyle>

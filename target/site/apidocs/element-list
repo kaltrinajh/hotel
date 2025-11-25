@@ -1,0 +1,6 @@
+com.acme.hotel
+com.acme.hotel.config
+com.acme.hotel.controller
+com.acme.hotel.entity
+com.acme.hotel.repository
+com.acme.hotel.service

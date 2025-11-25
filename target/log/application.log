@@ -1,0 +1,16 @@
+2025-11-14T10:32:10.475+01:00  INFO 11816 --- [restartedMain] com.acme.hotel.Application               : Starting Application using Java 25 with PID 11816 (C:\Users\49176\IdeaProjects\hotel\target\classes started by 49176 in C:\Users\49176\IdeaProjects\hotel)
+2025-11-14T10:32:10.494+01:00 DEBUG 11816 --- [restartedMain] com.acme.hotel.Application               : Running with Spring Boot v4.0.0-RC1, Spring v7.0.0-RC2
+2025-11-14T10:32:10.498+01:00  INFO 11816 --- [restartedMain] com.acme.hotel.Application               : The following 1 profile is active: "dev"
+2025-11-14T10:32:10.618+01:00  INFO 11816 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-11-14T10:32:10.625+01:00  INFO 11816 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-11-14T10:32:13.359+01:00  INFO 11816 --- [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with ports 8443 (https), 8080 (http)
+2025-11-14T10:32:13.386+01:00  INFO 11816 --- [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-11-14T10:32:13.386+01:00  INFO 11816 --- [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.13]
+2025-11-14T10:32:13.503+01:00  INFO 11816 --- [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 2878 ms
+2025-11-14T10:32:14.782+01:00  INFO 11816 --- [restartedMain] o.a.t.util.net.NioEndpoint.certificate   : Connector [https-jsse-nio-8443], TLS virtual host [_default_], certificate type [UNDEFINED] configured from keystore [C:\Users\49176\.keystore] using alias [tomcat] with trust store [null]
+2025-11-14T10:32:14.821+01:00  INFO 11816 --- [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on ports 8443 (https), 8080 (http) with context path '/'
+2025-11-14T10:32:15.066+01:00 DEBUG 11816 --- [restartedMain] s.w.s.m.m.a.RequestMappingHandlerMapping : 9 mappings in 'requestMappingHandlerMapping'
+2025-11-14T10:32:15.329+01:00  INFO 11816 --- [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 14 endpoints beneath base path '/actuator'
+2025-11-14T10:32:15.354+01:00  INFO 11816 --- [restartedMain] com.acme.hotel.Application               : Started Application in 5.996 seconds (process running for 6.935)
+2025-11-14T10:32:15.487+01:00 DEBUG 11816 --- [restartedMain] o.s.b.a.ApplicationAvailabilityBean      : Application availability state LivenessState changed to CORRECT
+2025-11-14T10:32:15.512+01:00 DEBUG 11816 --- [restartedMain] o.s.b.a.ApplicationAvailabilityBean      : Application availability state ReadinessState changed to ACCEPTING_TRAFFIC

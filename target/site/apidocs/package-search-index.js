@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html","k":"18"},{"l":"com.acme.hotel"},{"l":"com.acme.hotel.config"},{"l":"com.acme.hotel.controller"},{"l":"com.acme.hotel.entity"},{"l":"com.acme.hotel.repository"},{"l":"com.acme.hotel.service"}];updateSearchResults();

@@ -1,0 +1,46 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="" lang="">
+<head><meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+<title>HotelMapper xref</title>
+<link type="text/css" rel="stylesheet" href="../../../../stylesheet.css" />
+</head>
+<body>
+<div id="overview"><a href="../../../../../apidocs/com/acme/hotel/controller/HotelMapper.html">View Javadoc</a></div><pre>
+<a class="jxr_linenumber" name="L1" href="#L1">1</a>   <strong class="jxr_keyword">package</strong> com.acme.hotel.controller;
+<a class="jxr_linenumber" name="L2" href="#L2">2</a>   
+<a class="jxr_linenumber" name="L3" href="#L3">3</a>   <strong class="jxr_keyword">import</strong> com.acme.hotel.entity.Standort;
+<a class="jxr_linenumber" name="L4" href="#L4">4</a>   <strong class="jxr_keyword">import</strong> com.acme.hotel.entity.Angestellter;
+<a class="jxr_linenumber" name="L5" href="#L5">5</a>   <strong class="jxr_keyword">import</strong> com.acme.hotel.entity.Hotel;
+<a class="jxr_linenumber" name="L6" href="#L6">6</a>   <strong class="jxr_keyword">import</strong> org.mapstruct.Mapper;
+<a class="jxr_linenumber" name="L7" href="#L7">7</a>   <strong class="jxr_keyword">import</strong> org.mapstruct.Mapping;
+<a class="jxr_linenumber" name="L8" href="#L8">8</a>   <strong class="jxr_keyword">import</strong> <strong class="jxr_keyword">static</strong> org.mapstruct.NullValueMappingStrategy.RETURN_DEFAULT;
+<a class="jxr_linenumber" name="L9" href="#L9">9</a>   
+<a class="jxr_linenumber" name="L10" href="#L10">10</a>  <em class="jxr_comment">/// Mapper zwischen Entity-Klassen</em>
+<a class="jxr_linenumber" name="L11" href="#L11">11</a>  @Mapper(nullValueIterableMappingStrategy = RETURN_DEFAULT, componentModel = <span class="jxr_string">"spring"</span>)
+<a class="jxr_linenumber" name="L12" href="#L12">12</a>  <strong class="jxr_keyword">interface</strong> <a name="HotelMapper" href="../../../../com/acme/hotel/controller/HotelMapper.html#HotelMapper">HotelMapper</a> {
+<a class="jxr_linenumber" name="L13" href="#L13">13</a>      <em class="jxr_comment">/// Ein DTO-Objekt von [HotelDTO] in ein Objekt für [Hotel] konvertieren</em>
+<a class="jxr_linenumber" name="L14" href="#L14">14</a>      <em class="jxr_comment">///</em>
+<a class="jxr_linenumber" name="L15" href="#L15">15</a>      <em class="jxr_comment">/// @param dto DTO-Objekt für `HotelDTO` ohne ID</em>
+<a class="jxr_linenumber" name="L16" href="#L16">16</a>      <em class="jxr_comment">/// @return Konvertiertes `Hotel-Objekt` mit null als ID</em>
+<a class="jxr_linenumber" name="L17" href="#L17">17</a>      @Mapping(target = <span class="jxr_string">"id"</span>, ignore = <strong class="jxr_keyword">true</strong>)
+<a class="jxr_linenumber" name="L18" href="#L18">18</a>      <a name="Hotel" href="../../../../com/acme/hotel/entity/Hotel.html#Hotel">Hotel</a> toHotel(<a name="HotelDTO" href="../../../../com/acme/hotel/controller/HotelDTO.html#HotelDTO">HotelDTO</a> dto);
+<a class="jxr_linenumber" name="L19" href="#L19">19</a>  
+<a class="jxr_linenumber" name="L20" href="#L20">20</a>      <em class="jxr_comment">/// Ein DTO-Objekt von [StandortDTO] in ein Objekt für [Standort] konvertieren</em>
+<a class="jxr_linenumber" name="L21" href="#L21">21</a>      <em class="jxr_comment">///</em>
+<a class="jxr_linenumber" name="L22" href="#L22">22</a>      <em class="jxr_comment">/// @param dto DTO-Objekt für `StandortDTO`</em>
+<a class="jxr_linenumber" name="L23" href="#L23">23</a>      <em class="jxr_comment">/// @return Konvertiertes `Standort`-Objekt</em>
+<a class="jxr_linenumber" name="L24" href="#L24">24</a>      <a name="Standort" href="../../../../com/acme/hotel/entity/Standort.html#Standort">Standort</a> toStandort(<a name="StandortDTO" href="../../../../com/acme/hotel/controller/StandortDTO.html#StandortDTO">StandortDTO</a> dto);
+<a class="jxr_linenumber" name="L25" href="#L25">25</a>  
+<a class="jxr_linenumber" name="L26" href="#L26">26</a>      <em class="jxr_comment">/// Ein DTO-Objekt von [AngestellterDTO] in ein Objekt für [Angestellter] konvertieren.</em>
+<a class="jxr_linenumber" name="L27" href="#L27">27</a>      <em class="jxr_comment">///</em>
+<a class="jxr_linenumber" name="L28" href="#L28">28</a>      <em class="jxr_comment">/// @param dto DTO-Objekt für `AngestellterDTO`</em>
+<a class="jxr_linenumber" name="L29" href="#L29">29</a>      <em class="jxr_comment">/// @return Konvertiertes `Angestellter`-Objekt</em>
+<a class="jxr_linenumber" name="L30" href="#L30">30</a>      <a name="Angestellter" href="../../../../com/acme/hotel/entity/Angestellter.html#Angestellter">Angestellter</a> toAngestellter(<a name="AngestellterDTO" href="../../../../com/acme/hotel/controller/AngestellterDTO.html#AngestellterDTO">AngestellterDTO</a> dto);
+<a class="jxr_linenumber" name="L31" href="#L31">31</a>  
+<a class="jxr_linenumber" name="L32" href="#L32">32</a>      <a name="HotelDTO" href="../../../../com/acme/hotel/controller/HotelDTO.html#HotelDTO">HotelDTO</a> toDto(<a name="Hotel" href="../../../../com/acme/hotel/entity/Hotel.html#Hotel">Hotel</a> hotel);
+<a class="jxr_linenumber" name="L33" href="#L33">33</a>  }
+</pre>
+<hr/>
+<div id="footer">© 2016–2025 <a href="https://www.h-ka.de">Hochschule Karlsruhe</a></div>
+</body>
+</html>

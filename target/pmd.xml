@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<pmd xmlns="http://pmd.sourceforge.net/report/2.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://pmd.sourceforge.net/report/2.0.0 https://pmd.github.io/schema/report_2_0_0.xsd" version="7.17.0" timestamp="2025-11-14T10:29:27.439">
+<file name="C:\Users\49176\IdeaProjects\hotel\src\main\java\com\acme\hotel\config\DevConfig.java">
+<violation beginline="28" endline="28" begincolumn="41" endcolumn="82" rule="UnnecessaryFullyQualifiedName" ruleset="Code Style" package="com.acme.hotel.config" class="DevConfig" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.17.0/pmd_rules_java_codestyle.html#unnecessaryfullyqualifiedname" priority="4">
+Unnecessary qualifier 'com.acme.hotel.config': 'TomcatHttpConnector' is already in scope because it is declared in the same package
+</violation>
+<violation beginline="28" endline="28" begincolumn="84" endcolumn="123" rule="UnnecessaryFullyQualifiedName" ruleset="Code Style" package="com.acme.hotel.config" class="DevConfig" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.17.0/pmd_rules_java_codestyle.html#unnecessaryfullyqualifiedname" priority="4">
+Unnecessary qualifier 'com.acme.hotel.config': 'LogRequestHeaders' is already in scope because it is declared in the same package
+</violation>
+<violation beginline="28" endline="28" begincolumn="125" endcolumn="150" rule="UnnecessaryFullyQualifiedName" ruleset="Code Style" package="com.acme.hotel.config" class="DevConfig" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.17.0/pmd_rules_java_codestyle.html#unnecessaryfullyqualifiedname" priority="4">
+Unnecessary qualifier 'com.acme.hotel.config': 'K8s' is already in scope because it is declared in the same package
+</violation>
+</file>
+<file name="C:\Users\49176\IdeaProjects\hotel\src\main\java\com\acme\hotel\repository\AngestellterBuilder.java">
+<violation beginline="22" endline="22" begincolumn="67" endcolumn="94" rule="UnnecessaryWarningSuppression" ruleset="Best Practices" package="com.acme.hotel.repository" class="AngestellterBuilder" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.17.0/pmd_rules_java_bestpractices.html#unnecessarywarningsuppression" priority="3">
+Unnecessary suppression "PMD.AtLeastOneConstructor" in @SuppressWarnings annotation
+</violation>
+<violation beginline="23" endline="23" begincolumn="8" endcolumn="13" rule="ClassWithOnlyPrivateConstructorsShouldBeFinal" ruleset="Design" package="com.acme.hotel.repository" class="AngestellterBuilder" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.17.0/pmd_rules_java_design.html#classwithonlyprivateconstructorsshouldbefinal" priority="1">
+This class has only private constructors and may be final
+</violation>
+</file>
+<file name="C:\Users\49176\IdeaProjects\hotel\src\main\java\com\acme\hotel\repository\HotelBuilder.java">
+<violation beginline="29" endline="29" begincolumn="67" endcolumn="94" rule="UnnecessaryWarningSuppression" ruleset="Best Practices" package="com.acme.hotel.repository" class="HotelBuilder" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.17.0/pmd_rules_java_bestpractices.html#unnecessarywarningsuppression" priority="3">
+Unnecessary suppression "PMD.AtLeastOneConstructor" in @SuppressWarnings annotation
+</violation>
+<violation beginline="30" endline="30" begincolumn="8" endcolumn="13" rule="ClassWithOnlyPrivateConstructorsShouldBeFinal" ruleset="Design" package="com.acme.hotel.repository" class="HotelBuilder" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.17.0/pmd_rules_java_design.html#classwithonlyprivateconstructorsshouldbefinal" priority="1">
+This class has only private constructors and may be final
+</violation>
+</file>
+<file name="C:\Users\49176\IdeaProjects\hotel\src\main\java\com\acme\hotel\repository\HotelRepository.java">
+<violation beginline="17" endline="17" begincolumn="1" endcolumn="44" rule="UnnecessaryWarningSuppression" ruleset="Best Practices" package="com.acme.hotel.repository" class="HotelRepository" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.17.0/pmd_rules_java_bestpractices.html#unnecessarywarningsuppression" priority="3">
+Unnecessary @SuppressWarnings annotation
+</violation>
+</file>
+<file name="C:\Users\49176\IdeaProjects\hotel\src\main\java\com\acme\hotel\repository\MockDB.java">
+<violation beginline="40" endline="40" begincolumn="19" endcolumn="34" rule="UnusedLocalVariable" ruleset="Best Practices" package="com.acme.hotel.repository" class="MockDB" method="&lt;clinit&gt;" variable="currencyGermany" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.17.0/pmd_rules_java_bestpractices.html#unusedlocalvariable" priority="3">
+Avoid unused local variables such as 'currencyGermany'.
+</violation>
+<violation beginline="70" endline="70" begincolumn="24" endcolumn="32" rule="UnusedPrivateMethod" ruleset="Best Practices" package="com.acme.hotel.repository" class="MockDB" method="buildURL" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.17.0/pmd_rules_java_bestpractices.html#unusedprivatemethod" priority="3">
+Avoid unused private methods such as 'buildURL(String)'.
+</violation>
+</file>
+<file name="C:\Users\49176\IdeaProjects\hotel\src\main\java\com\acme\hotel\repository\StandortBuilder.java">
+<violation beginline="22" endline="22" begincolumn="67" endcolumn="94" rule="UnnecessaryWarningSuppression" ruleset="Best Practices" package="com.acme.hotel.repository" class="StandortBuilder" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.17.0/pmd_rules_java_bestpractices.html#unnecessarywarningsuppression" priority="3">
+Unnecessary suppression "PMD.AtLeastOneConstructor" in @SuppressWarnings annotation
+</violation>
+<violation beginline="23" endline="23" begincolumn="8" endcolumn="13" rule="ClassWithOnlyPrivateConstructorsShouldBeFinal" ruleset="Design" package="com.acme.hotel.repository" class="StandortBuilder" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.17.0/pmd_rules_java_design.html#classwithonlyprivateconstructorsshouldbefinal" priority="1">
+This class has only private constructors and may be final
+</violation>
+</file>
+<suppressedviolation filename="C:\Users\49176\IdeaProjects\hotel\src\main\java\com\acme\hotel\config\K8s.java" suppressiontype="@suppresswarnings" msg="Avoid short class names like K8s" usermsg=""></suppressedviolation>
+</pmd>
